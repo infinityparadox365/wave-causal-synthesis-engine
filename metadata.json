@@ -1,0 +1,10 @@
+
+{
+  "name": "WAVE | Causal Synthesis Engine",
+  "description": "Navigate the causal fabric of reality. Predict structural shifts and systemic ripples through high-fidelity temporal synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
